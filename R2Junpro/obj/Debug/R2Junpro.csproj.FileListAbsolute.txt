@@ -1,0 +1,10 @@
+C:\Users\Asus\source\repos\R2Junpro\R2Junpro\bin\Debug\R2Junpro.exe.config
+C:\Users\Asus\source\repos\R2Junpro\R2Junpro\bin\Debug\R2Junpro.exe
+C:\Users\Asus\source\repos\R2Junpro\R2Junpro\bin\Debug\R2Junpro.pdb
+C:\Users\Asus\source\repos\R2Junpro\R2Junpro\obj\Debug\R2Junpro.csproj.AssemblyReference.cache
+C:\Users\Asus\source\repos\R2Junpro\R2Junpro\obj\Debug\R2Junpro.Form1.resources
+C:\Users\Asus\source\repos\R2Junpro\R2Junpro\obj\Debug\R2Junpro.Properties.Resources.resources
+C:\Users\Asus\source\repos\R2Junpro\R2Junpro\obj\Debug\R2Junpro.csproj.GenerateResource.cache
+C:\Users\Asus\source\repos\R2Junpro\R2Junpro\obj\Debug\R2Junpro.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\R2Junpro\R2Junpro\obj\Debug\R2Junpro.exe
+C:\Users\Asus\source\repos\R2Junpro\R2Junpro\obj\Debug\R2Junpro.pdb
